@@ -1,0 +1,718 @@
+
+
+
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurang Prajapati - Global Fractional Recruiter | Executive Search & Talent Partner</title>
+    <meta name="description" content="Global Fractional Recruiter specializing in Executive Search, Leadership Hiring, and RPO services across India, EMEA, and APAC. 9+ years experience with Fortune 500 companies.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .process-step {
+            position: relative;
+        }
+        
+        .process-step::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: -20px;
+            width: 40px;
+            height: 2px;
+            background: #e5e7eb;
+            transform: translateY(-50%);
+        }
+        
+        .process-step:last-child::after {
+            display: none;
+        }
+        
+        @media (max-width: 768px) {
+            .process-step::after {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm z-50 border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-gray-900">Gaurang Prajapati</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-blue-600 transition-colors">About</a>
+                    <a href="#services" class="text-gray-600 hover:text-blue-600 transition-colors">Services</a>
+                    <a href="#process" class="text-gray-600 hover:text-blue-600 transition-colors">Process</a>
+                    <a href="#hire" class="text-gray-600 hover:text-blue-600 transition-colors">Hire Me</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-600 transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 pb-16 gradient-bg text-white">
+        <div class="max-w-6xl mx-auto px-6 py-20 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 fade-in">
+                Your On-Demand Global<br>
+                <span class="text-yellow-300">Talent Partner</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-blue-100 max-w-3xl mx-auto fade-in">
+                9+ years of executive search expertise across India, EMEA, and APAC. 
+                Helping startups and global organizations scale efficiently through flexible, fractional recruitment services.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in">
+                <button onclick="scrollToSection('contact')" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-blue-50 transition-colors">
+                    Book a Consultation
+                </button>
+                <button onclick="scrollToSection('hire')" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                    Hire Me Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h2 class="text-4xl font-bold mb-6 text-gray-900">About Me</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        As a Global Fractional Recruiter with 9+ years of experience, I specialize in executive search, 
+                        leadership hiring, and full-cycle recruitment across Tech and Non-Tech domains.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-6">
+                        With 3+ years of team leadership experience, I've successfully partnered with Fortune 500 
+                        companies including PayPal, Dell, and Salesforce, delivering strategic talent solutions 
+                        that drive business growth.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600">9+</div>
+                            <div class="text-gray-600">Years Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600">500+</div>
+                            <div class="text-gray-600">Successful Placements</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900">Expertise Areas</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <div class="w-3 h-3 bg-blue-600 rounded-full mr-3"></div>
+                                <span>Executive & Leadership Search</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-3 h-3 bg-blue-600 rounded-full mr-3"></div>
+                                <span>Fractional Recruitment Services</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-3 h-3 bg-blue-600 rounded-full mr-3"></div>
+                                <span>Global Talent Strategy</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-3 h-3 bg-blue-600 rounded-full mr-3"></div>
+                                <span>RPO & Project-Based Hiring</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-bold mb-4 text-gray-900">Fractional Recruitment Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Flexible, on-demand recruitment solutions tailored to your business needs and growth stage
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover fade-in">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Fractional Talent Partner</h3>
+                    <p class="text-gray-600">
+                        Hour-based recruitment support with flexible retainer plans. Perfect for startups and SMEs 
+                        needing expert recruitment without full-time commitment.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover fade-in">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 16c2.5 0 4.847.655 6.879 1.804M15 10a3 3 0 11-6 0 3 3 0 016 0zm6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Leadership & Executive Search</h3>
+                    <p class="text-gray-600">
+                        Specialized executive search for C-level, VP, and senior leadership positions. 
+                        Deep market knowledge and extensive network across global markets.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover fade-in">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Project-Based Hiring / RPO</h3>
+                    <p class="text-gray-600">
+                        Complete recruitment process outsourcing for specific projects or departments. 
+                        Scalable solutions for rapid team expansion and specialized hiring needs.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover fade-in">
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Talent Mapping & Research</h3>
+                    <p class="text-gray-600">
+                        Comprehensive market intelligence and talent mapping services. 
+                        Strategic insights into talent availability, compensation trends, and competitive landscape.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover fade-in">
+                    <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Employer Branding Support</h3>
+                    <p class="text-gray-600">
+                        Strategic employer branding consultation to enhance your talent attraction capabilities. 
+                        Build compelling employer value propositions that attract top talent.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-bold mb-4 text-gray-900">How We Work Together</h2>
+                <p class="text-xl text-gray-600">A streamlined process designed for efficiency and results</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 lg:grid-cols-6 gap-8">
+                <div class="text-center process-step fade-in">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white font-bold text-xl">1</span>
+                    </div>
+                    <h3 class="font-bold mb-2">Onboard</h3>
+                    <p class="text-sm text-gray-600">Initial consultation and partnership setup</p>
+                </div>
+                
+                <div class="text-center process-step fade-in">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white font-bold text-xl">2</span>
+                    </div>
+                    <h3 class="font-bold mb-2">Define Roles</h3>
+                    <p class="text-sm text-gray-600">Detailed role specifications and requirements</p>
+                </div>
+                
+                <div class="text-center process-step fade-in">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white font-bold text-xl">3</span>
+                    </div>
+                    <h3 class="font-bold mb-2">Source</h3>
+                    <p class="text-sm text-gray-600">Global talent sourcing and market research</p>
+                </div>
+                
+                <div class="text-center process-step fade-in">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white font-bold text-xl">4</span>
+                    </div>
+                    <h3 class="font-bold mb-2">Screen</h3>
+                    <p class="text-sm text-gray-600">Comprehensive candidate evaluation</p>
+                </div>
+                
+                <div class="text-center process-step fade-in">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white font-bold text-xl">5</span>
+                    </div>
+                    <h3 class="font-bold mb-2">Hire</h3>
+                    <p class="text-sm text-gray-600">Interview coordination and offer management</p>
+                </div>
+                
+                <div class="text-center process-step fade-in">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white font-bold text-xl">6</span>
+                    </div>
+                    <h3 class="font-bold mb-2">Report</h3>
+                    <p class="text-sm text-gray-600">Regular updates and performance metrics</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hire Me Section -->
+    <section id="hire" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-bold mb-4 text-gray-900">Ready to Hire Me?</h2>
+                <p class="text-xl text-gray-600">Let's discuss your custom recruitment needs and build the perfect solution together</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Custom Pricing Card -->
+                <div class="bg-white p-10 rounded-2xl shadow-xl border-2 border-blue-500 card-hover fade-in">
+                    <div class="text-center mb-8">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-3xl font-bold mb-2">Custom Pricing</h3>
+                        <p class="text-gray-600 mb-6">Tailored solutions based on your specific needs</p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Flexible engagement models</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Volume discounts available</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Dedicated fractional recruiter</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Global coverage (India, EMEA, APAC)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>90-day replacement guarantee</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>24-hour response guarantee</span>
+                        </li>
+                    </ul>
+                    
+                    <button onclick="scrollToSection('contact')" class="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold hover:bg-blue-700 transition-colors text-lg">
+                        Schedule a Call
+                    </button>
+                </div>
+                
+                <!-- Call to Action with Image -->
+                <div class="fade-in text-center">
+                    <div class="mb-8">
+                        <svg class="w-64 h-64 mx-auto text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Let's Talk About Your Hiring Needs</h3>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Every organization has unique talent requirements. I'll work with you to create a 
+                        custom recruitment solution that fits your budget, timeline, and specific needs.
+                    </p>
+                    
+                    <div class="bg-blue-50 p-6 rounded-lg mb-6">
+                        <h4 class="font-bold mb-2 text-blue-900">What We'll Discuss:</h4>
+                        <ul class="text-left text-gray-700 space-y-2">
+                            <li>• Your current hiring challenges</li>
+                            <li>• Specific roles and requirements</li>
+                            <li>• Timeline and budget considerations</li>
+                            <li>• Custom engagement model options</li>
+                            <li>• Success metrics and guarantees</li>
+                        </ul>
+                    </div>
+                    
+                    <button onclick="scrollToSection('contact')" class="bg-green-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-green-700 transition-colors text-lg">
+                        📞 Book Your Free Consultation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-bold mb-4 text-gray-900">Testimonials</h2>
+                <p class="text-xl text-gray-600">What our partners say about working with us</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-blue-600 font-bold">AH</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Andrei Hogea</div>
+                            <div class="text-gray-600 text-sm">CTO, Kantar</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "I had the pleasure of working with Gaurang as our TA partner, and he helped us close some of the best candidates we've hired. He quickly understands business needs, brings strong attention to detail, and is great to collaborate with."
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-purple-600 font-bold">JSO</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Joao Sa Osorio</div>
+                            <div class="text-gray-600 text-sm">Head of Engineering, Kantar</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "It was a pleasure partnering with Gaurang Prajapati on a number of our key tech recruitment initiatives, his expertise and deep understanding of the hiring landscape across EMEA and APAC were instrumental in helping us secure top-tier talent. Thanks"
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-green-600 font-bold">JH</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Jeremy Hueting</div>
+                            <div class="text-gray-600 text-sm">VP of Engineering, Kantar</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Great support from Gaurang on a number of roles. Clear communication and very quick to respond. Thank you!"
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-orange-600 font-bold">IB</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Imma Bardes</div>
+                            <div class="text-gray-600 text-sm">Global People Director, Kantar</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Gaurang has been a highly committed team member from the first day. This is not always the case with Consultants. He's quick, he understood the company needs from the beginning. A great asset. I definitely will rehire him if we have the option."
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-red-600 font-bold">SW</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Sam Wheeler</div>
+                            <div class="text-gray-600 text-sm">Director of Engineering, Kantar</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Gaurang provided excellent support during a major hiring initiative at Kantar."
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-indigo-600 font-bold">CS</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Célia Silva</div>
+                            <div class="text-gray-600 text-sm">Global TA Lead, Kantar</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Gaurang made a great impact to our project through his reliability, clear communication, proactive problem-solving & professionalism, ensuring our recruitment processes were efficient and seamless and proving himself to be an invaluable team member."
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-teal-600 font-bold">VK</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Vipin Kovoor</div>
+                            <div class="text-gray-600 text-sm">QA Director, Kantar</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "It was great working with Gaurang during the past few months to find and ultimately hire great Automation Engineers for our QA group. He was always willing to listen to our feedback and change his approach to get the best talent."
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-pink-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-pink-600 font-bold">NB</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Natalia Bichevina</div>
+                            <div class="text-gray-600 text-sm">Client Manager, CT Executive Search</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "I and Gaurang worked together for a niche Leadership hiring project, and I was truly impressed with his professionalism, market expertise, and ability to quickly identify and engage top-tier candidates. He made the entire process seamless."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-bold mb-4 text-gray-900">Let's Build Your Dream Team</h2>
+                <p class="text-xl text-gray-600">Ready to scale your organization with top talent? Let's discuss your needs.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in">
+                    <h3 class="text-2xl font-bold mb-6">Get in Touch</h3>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <svg class="w-6 h-6 text-blue-600 mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>gaurangatwork@outlook.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-6 h-6 text-blue-600 mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>Global Coverage: India, EMEA, APAC</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h4 class="font-bold mb-2">Quick Response Guarantee</h4>
+                        <p class="text-gray-600">I respond to all inquiries within 24 hours. For urgent hiring needs, 
+                        I'm available for same-day consultation calls.</p>
+                    </div>
+                </div>
+                
+                <div class="fade-in">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Name *</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email *</label>
+                            <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Company</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Service Interest</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                <option>Fractional Recruitment</option>
+                                <option>Executive Search</option>
+                                <option>RPO Services</option>
+                                <option>Talent Mapping</option>
+                                <option>Employer Branding</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message *</label>
+                            <textarea required rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">Gaurang Prajapati</div>
+                    <p class="text-gray-400">
+                        Global Fractional Recruiter specializing in executive search and talent strategy 
+                        across India, EMEA, and APAC regions.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Fractional Recruitment</li>
+                        <li>Executive Search</li>
+                        <li>RPO Services</li>
+                        <li>Talent Mapping</li>
+                        <li>Employer Branding</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <div>gaurangatwork@outlook.com</div>
+                        <div>Global Coverage Available</div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Gaurang Prajapati - Global Fractional Recruiter. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Add click handlers to navigation links
+        document.querySelectorAll('nav a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                scrollToSection(targetId);
+            });
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Mobile menu toggle
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            // Simple mobile menu implementation
+            alert('Mobile menu would open here. This is a demo version.');
+        });
+
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show success message
+            const formData = new FormData(this);
+            const name = formData.get('name') || this.querySelector('input[type="text"]').value;
+            
+            // Create success message
+            const successDiv = document.createElement('div');
+            successDiv.className = 'bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded mb-4';
+            successDiv.innerHTML = `
+                <strong>Thank you, ${name}!</strong> Your message has been sent successfully. 
+                I'll get back to you within 24 hours.
+            `;
+            
+            // Insert success message before the form
+            this.parentNode.insertBefore(successDiv, this);
+            
+            // Reset form
+            this.reset();
+            
+            // Remove success message after 5 seconds
+            setTimeout(() => {
+                successDiv.remove();
+            }, 5000);
+        });
+
+        // Add hire me button functionality
+        document.querySelectorAll('#hire button').forEach(button => {
+            button.addEventListener('click', function() {
+                scrollToSection('contact');
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98ef523160fd0332',t:'MTc2MDUzMTM1Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
